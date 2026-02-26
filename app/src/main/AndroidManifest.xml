@@ -9,15 +9,26 @@
         android:roundIcon="@drawable/ic_bucket_list"
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
+
         <activity android:name=".activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-       <activity android:name=".activities.TaskList">
 
-       </activity>
+        <activity
+            android:name=".activities.ExperienceActivity"
+            android:label="Experience" />
+
+        <activity
+            android:name=".activities.SkillsActivity"
+            android:label="Skills" />
+
+        <activity
+            android:name=".activities.EducationActivity"
+            android:label="Education" />
+
     </application>
 
 </manifest>

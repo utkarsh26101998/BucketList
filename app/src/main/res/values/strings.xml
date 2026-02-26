@@ -1,3 +1,29 @@
 <resources>
-    <string name="app_name">bucketlist</string>
+    <string name="app_name">Utkarsh Gupta | Portfolio</string>
+
+    <!-- Profile -->
+    <string name="profile_name">Utkarsh Gupta</string>
+    <string name="profile_title">Senior Manager — Backend Engineering</string>
+    <string name="profile_location">Gurugram, India</string>
+    <string name="profile_email">guptau248@gmail.com</string>
+    <string name="profile_phone">+91–9984796445</string>
+    <string name="profile_summary">Backend engineer with 7+ years of experience building high-throughput APIs, event-driven systems, and distributed microservices at scale. Expertise in Java, Spring Boot, Kafka, and Redis.</string>
+
+    <!-- Navigation -->
+    <string name="nav_experience">Experience</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_education">Education</string>
+
+    <!-- Section titles -->
+    <string name="title_experience">Work Experience</string>
+    <string name="title_skills">Technologies</string>
+    <string name="title_education">Education</string>
+
+    <!-- Education -->
+    <string name="edu_institution">PSIT Kanpur</string>
+    <string name="edu_degree">B.Tech. (Electronics &amp; Communication)</string>
+    <string name="edu_year">2015 — 2019</string>
+
+    <!-- Initials -->
+    <string name="profile_initials">UG</string>
 </resources>

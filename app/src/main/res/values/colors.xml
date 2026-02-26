@@ -1,6 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#6200EE</color>
-    <color name="colorPrimaryDark">#3700B3</color>
-    <color name="colorAccent">#03DAC5</color>
+    <!-- Primary palette - Dark Navy -->
+    <color name="colorPrimary">#1A237E</color>
+    <color name="colorPrimaryDark">#0D1442</color>
+    <color name="colorAccent">#00BFA5</color>
+
+    <!-- Background colors -->
+    <color name="colorBackground">#121212</color>
+    <color name="colorSurface">#1E1E2E</color>
+    <color name="colorCardBackground">#252540</color>
+
+    <!-- Text colors -->
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#B0BEC5</color>
+    <color name="colorTextAccent">#00BFA5</color>
+    <color name="colorTextMuted">#78909C</color>
+
+    <!-- Accent variations -->
+    <color name="colorAccentLight">#64FFDA</color>
+    <color name="colorAccentDark">#00897B</color>
+
+    <!-- Skill chip colors -->
+    <color name="chipBackgroundLanguages">#1A3A5C</color>
+    <color name="chipBackgroundDatabases">#1A4A3A</color>
+    <color name="chipBackgroundMessaging">#3A1A4A</color>
+    <color name="chipBackgroundCloud">#4A3A1A</color>
+    <color name="chipBackgroundArchitecture">#1A3A3A</color>
+    <color name="chipBackgroundCoursework">#3A1A2A</color>
+
+    <!-- Divider -->
+    <color name="colorDivider">#37474F</color>
+
+    <!-- Button colors -->
+    <color name="colorButtonPrimary">#00BFA5</color>
+    <color name="colorButtonText">#FFFFFF</color>
+
+    <!-- Status bar -->
+    <color name="colorStatusBar">#0D1442</color>
+
+    <!-- Experience card accent colors -->
+    <color name="colorAirtel">#ED1C24</color>
+    <color name="colorNaukri">#4A90D9</color>
+    <color name="colorTCS">#0072C6</color>
 </resources>
