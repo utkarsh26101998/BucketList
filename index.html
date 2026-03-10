@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Chess Game</h1>
+            <div class="game-info">
+                <div class="turn-indicator">
+                    <span id="current-turn">White to move</span>
+                </div>
+                <button id="reset-btn" class="reset-button">New Game</button>
+            </div>
+        </header>
+        
+        <main>
+            <div class="chess-board-container">
+                <div id="chess-board" class="chess-board"></div>
+            </div>
+            
+            <div class="game-status">
+                <div id="status-message" class="status-message"></div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
